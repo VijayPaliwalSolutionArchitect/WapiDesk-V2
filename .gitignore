@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+*.log
+
+# Databases & local state
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+.env
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
